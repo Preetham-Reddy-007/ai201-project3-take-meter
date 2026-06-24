@@ -1,0 +1,15 @@
+{
+  "baseline_accuracy": 0.6207,
+  "finetuned_accuracy": 0.5172,
+  "improvement": -0.1034,
+  "test_set_size": 29,
+  "label_map": {
+    "political_controversy": 0,
+    "institutional_failure": 1,
+    "minor_report": 2,
+    "help_request": 3,
+    "hot_take": 4,
+    "crime": 5
+  },
+  "model": "distilbert-base-uncased"
+}
